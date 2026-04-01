@@ -8,7 +8,7 @@
 
 ## 源码仓库（GitHub）
 
-[https://github.com/Maple-ning/chat](https://github.com/Maple-ning/chat)
+[https://github.com/Maple-ning/maple-chat](https://github.com/Maple-ning/maple-chat)
 
 ## 项目结构
 
