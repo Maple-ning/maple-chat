@@ -6,6 +6,10 @@
 
 **演示地址：** [http://8.163.46.202/chat](http://8.163.46.202/chat)
 
+## 源码仓库（GitHub）
+
+[https://github.com/Maple-ning/chat](https://github.com/Maple-ning/chat)
+
 ## 项目结构
 
 | 目录 | 说明 |
