@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  overflow-y: auto;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.dark .ant-card {
+  background: #111827;
+  border-color: #1f2937;
+  box-shadow: none;
+}
+
+.dark .ant-card-head {
+  color: #f3f4f6;
+  border-bottom-color: #1f2937;
+}
+
+.dark .ant-card-body {
+  color: #d1d5db;
+}
+
+.dark .ant-input,
+.dark .ant-input-affix-wrapper,
+.dark .ant-select-selector {
+  background: #111827 !important;
+  border-color: #374151 !important;
+  color: #e5e7eb !important;
+}
